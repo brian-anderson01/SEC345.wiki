@@ -9,7 +9,7 @@
 * Affinity Bias
   * We see someone who has a similar background as having an affinity with them, this could be someone who reminds us of someone we know and like.
 * Halo Effect
- * When we see one great thing about someone and that one great thing outshines every other trait of that person which affects our view of them.
+  * When we see one great thing about someone and that one great thing outshines every other trait of that person which affects our view of them.
 * Similarity Bias
   * We want to surround ourselves with people we feel have similarities to us. This makes us want to work more with people who are similar to ourselves.
 * Contrast Effect
