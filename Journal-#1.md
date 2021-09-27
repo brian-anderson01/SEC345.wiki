@@ -139,6 +139,6 @@
 * Plan of Action and Milestones
   * Develop a plan of action and milestones for completing all recommended changes from the assessment report.
 
-### Authorize
+### Step 6: Authorize
 
 
