@@ -24,7 +24,7 @@
 ## NIST Risk Management Framework
 * The NIST risk management framework provides a process that uses security and privacy to develop a development lifecycle. This framework takes into account effectiveness, efficiency, and constraints due to laws, standards, regulations, and more. The idea of the framework is that it's universal, meaning it can be used in any organization in any industry.
 
-### Task 1: Prepare tasks, responsibilities, and supporting roles
+### Task 1: Prepare
 
 * Risk Management roles
   * Individuals are assigned to specific roles to distribute responsibility. Individuals that are assigned roles may be internal or external to the organization. It is vital that these roles are established as there cannot be any conflict of interest or other issues that could affect the process.
@@ -141,4 +141,37 @@
 
 ### Step 6: Authorize
 
+* Authorization Package
+ * An authorization package includes security and privacy plans, assessments, milestones, and an executive summary. This package is to be assembled and submitted to an authorizing official.
 
+* Risk analysis and determination
+  * Analyze common access controls in systems and determine risk from the use and implementation of these common controls.
+
+* Risk Response
+  * After analyzing the risk in common access controls for the system, implement a plan to mitigate these risks.
+
+* Authorization Decision
+ * Authorizing officials must determine if the risks in the common controls are acceptable or not.
+
+* Authorization Reporting
+  * Authorizing officials report any common controls that represent a significant risk to the organization.
+
+### Step 7: Monitor
+
+* System and Environment Changes
+  * With changes now made, monitor the system and environment to determine any impacts to the system that have occurred as a result of changes.
+
+* Ongoing Assessments
+  * Assess all controls implemented into the system as according to the plans earlier in the process
+
+* Ongoing Risk Response
+  * Respond to any risk that may become apparent because of ongoing monitoring activities.
+
+* Security and Privacy Reporting
+  * The results of the monitoring activities of the system are documented and then reported to authorizing officials. Monitoring continues.
+
+* Ongoing Authorization
+  * Continue to monitor systems and determine whether the risk is acceptable or not.
+
+* System Disposal
+  * Implement a plan that can be referenced when a system is removed from operation.
