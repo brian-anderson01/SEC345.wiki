@@ -151,7 +151,7 @@
   * After analyzing the risk in common access controls for the system, implement a plan to mitigate these risks.
 
 * Authorization Decision
- * Authorizing officials must determine if the risks in the common controls are acceptable or not.
+  * Authorizing officials must determine if the risks in the common controls are acceptable or not.
 
 * Authorization Reporting
   * Authorizing officials report any common controls that represent a significant risk to the organization.
