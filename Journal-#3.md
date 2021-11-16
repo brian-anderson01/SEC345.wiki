@@ -66,15 +66,54 @@
 * Required effort to become and stay compliant takes away budget for care-related activities
 * Degraded client/customer/patient experience, required to approve record disclosure which can delay care
 * Expensive for organizations to stay compliant, increases overhead and complexity
+
+
+
 # Payment Card Industry Data Security Standard (PCI-DSS)
-### History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)
+### History and background of the regulation
+* The first iteration was created in December 2004
+* Latest version, 3.2.1 released in May 2018
+* PCI’s founding members American Express, Discover Financial Services, JCB International, Mastercard, and Visa are all responsible for the introduction of PCI DSS
+* PCI was founded to create a common standard and to  counter a rise in payment fraud
 ### General description of the regulation
+*  Payment Card Industry Data Security Standard (PCI - DSS) Is a guideline that clearly defines the technical and operational requirements with a focus on protecting cardholder information.
 ### Who must comply with the regulation
+* “Industry Stakeholders”(anyone who processes, uses, or stores credit cards online or offline)
+* All businesses that process, store, or transmit payment card information are required to comply with the PCI DSS.
 ### Notes on the specific controls/requirements of the regulation
+* Build and Maintain a Secure Network
+  * Install and maintain a firewall configuration to protect cardholder data
+  * Do not use vendor-supplied defaults for system passwords and other security parameters
+* Protect Cardholder Data
+  * Protect stored cardholder data
+  * Encrypt transmission of cardholder data across open, public networks
+* Maintain a Vulnerability Management Program
+  * Use and regularly update anti-virus software or programs
+  * Develop and maintain secure systems and applications
+* Implement Strong Access Control Measures
+  * Restrict access to cardholder data by business need-to-know
+  * Assign a unique ID to each person with computer access
+  * Restrict physical access to cardholder data
+* Regularly Monitor and Test Networks
+  * Track and monitor all access to network resources and cardholder data
+  * Regularly test security systems and processes
+* Maintain an Information Security Policy
+ * Maintain a policy that addresses information security for employees and contractors
 ### The enforcement mechanisms and the penalties for non-compliance
-### Notes on how hard/easy it is for organizations to comply and most challenging controls
+* Having a DSI certificate is not required, but may cause additional fees during payment processing and validation
+* Failure to comply with regulation standards will result in the revocation of PCI compliance certification
+* Enforcement is carried out by the merchant bank that is responsible for the company (companies like, Visa, MasterCard, American Express, Discover, JCB International)
+* PCI compliance fines vary in amount depending on company size, duration, and scope of noncompliance but range from 5,000 to $100,000 a month 
+### How hard or easy it is for organizations to comply?
+* The hardest to implement might be tracking all network data and resources due to the constant financial requirement and/or need for dedicated personnel strictly for data protection
+* Monitoring and testing networks require dedicated time to implement and manage consistently, especially when considering the impact of workflow within the company. Testing a network and security controls while it’s live can cause slowdowns for employees.
 ### The benefits/value of the regulation
+* PCI-DSS created an unformed standard regarding data security for the payment card industry. 
+* The Regulation seems to be updated every couple of years ensuring that new issues are addressed. 
+* The implementation of security now means that down the line, the cost of data loss would be less than if you had no security in place.
 ### The potential drawbacks/challenges/weaknesses of the regulation
+* It can be unrealistic to cover all controls exactly as defined ie: there will be some overlap and/or cutting corners
+* Additionally, new forms of business such as Apple Pay, and Venmo caused issues with PCI-DSS resulting in vague instructions regarding third-party certification  
 
 # Gramm-Leach-Bliley (GLBA) and Sarbanes-Oxley (SOX)
 ### History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)
